@@ -145,16 +145,16 @@
 /* SettingsController+Panel.m:149 */
 "Dock Settings" = "Dock Settings";
 
-/* SettingsController+Panel.m:166, SettingsController+Panel.m:167 */
+/* SettingsController+Panel.m:167 */
 "Dock" = "Dock";
 
-/* SettingsController+Panel.m:174, SettingsController+Panel.m:175 */
+/* SettingsController+Panel.m:175 */
 "Appearance" = "Appearance";
 
-/* SettingsController+Panel.m:182, SettingsController+Panel.m:183 */
+/* SettingsController+Panel.m:183 */
 "Behavior" = "Behavior";
 
-/* SettingsController+Panel.m:190, SettingsController+Panel.m:191 */
+/* SettingsController+Panel.m:191 */
 "Applications" = "Applications";
 
 /* SettingsController+Panel.m:199 */
@@ -313,7 +313,7 @@
 /* SettingsController+Panel.m:665 */
 "Close" = "Close";
 
-/* SettingsController+Panel.m:700, SettingsController+Panel.m:701 */
+/* SettingsController+Panel.m:701 */
 "Extras" = "Extras";
 
 /* SettingsController+Panel.m:706 */
