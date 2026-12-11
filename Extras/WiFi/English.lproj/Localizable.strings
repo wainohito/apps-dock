@@ -1,0 +1,75 @@
+/* Extras/WiFi/DockWiFiExtra.m:532 */
+" [test data]" = " [test data]";
+
+/* Extras/WiFi/DockWiFiExtra.m:536 */
+"WLAN: %s (%d dBm, channel %d, %s)%@" = "WLAN: %s (%d dBm, channel %d, %s)%@";
+
+/* Extras/WiFi/DockWiFiExtra.m:542 */
+"WLAN: joining %s%@" = "WLAN: joining %s%@";
+
+/* Extras/WiFi/DockWiFiExtra.m:545 */
+"WLAN: not connected%@" = "WLAN: not connected%@";
+
+/* Extras/WiFi/DockWiFiExtra.m:567 */
+"WLAN: %@" = "WLAN: %@";
+
+/* Extras/WiFi/DockWiFiExtra.m:572 */
+"WLAN: joining %@" = "WLAN: joining %@";
+
+/* Extras/WiFi/DockWiFiExtra.m:574 */
+"WLAN: not connected" = "WLAN: not connected";
+
+/* Extras/WiFi/DockWiFiExtra.m:580 */
+"Disconnect from %@" = "Disconnect from %@";
+
+/* Extras/WiFi/DockWiFiExtra.m:589 */
+"Looking for networks…" = "Looking for networks…";
+
+/* Extras/WiFi/DockWiFiExtra.m:590 */
+"No networks found" = "No networks found";
+
+/* Extras/WiFi/DockWiFiExtra.m:603 */
+"  (802.1X: use wlan(8))" = "  (802.1X: use wlan(8))";
+
+/* Extras/WiFi/DockWiFiExtra.m:604 */
+"  (secured)" = "  (secured)";
+
+/* Extras/WiFi/DockWiFiExtra.m:614 */
+"Scan Again" = "Scan Again";
+
+/* Extras/WiFi/DockWiFiExtra.m:619 */
+"Open Network Settings…" = "Open Network Settings…";
+
+/* Extras/WiFi/DockWiFiExtra.m:620 */
+"Network" = "Network";
+
+/* Extras/WiFi/DockWiFiExtra.m:643 */
+"wlan(8) failed." = "wlan(8) failed.";
+
+/* Extras/WiFi/DockWiFiExtra.m:715 */
+"The passphrase for “%@”:" = "The passphrase for “%@”:";
+
+/* Extras/WiFi/DockWiFiExtra.m:724 */
+"That passphrase for “%@” is incorrect. Try again:" = "That passphrase for “%@” is incorrect. Try again:";
+
+/* Extras/WiFi/DockWiFiExtra.m:725 */
+"The saved passphrase for “%@” is incorrect. Type it again:" = "The saved passphrase for “%@” is incorrect. Type it again:";
+
+/* Extras/WiFi/DockWiFiExtra.m:741 */
+"Could not join “%@”. %@." = "Could not join “%@”. %@.";
+
+/* Extras/WiFi/DockWiFiExtra.m:744 */
+"The network is not in range" = "The network is not in range";
+
+/* Extras/WiFi/DockWiFiExtra.m:744 */
+"wlan(8) failed" = "wlan(8) failed";
+
+/* Extras/WiFi/DockWiFiExtra.m:775 */
+"Join WLAN Network" = "Join WLAN Network";
+
+/* Extras/WiFi/DockWiFiExtra.m:803 */
+"Join" = "Join";
+
+/* Extras/WiFi/DockWiFiExtra.m:813 */
+"Cancel" = "Cancel";
+
