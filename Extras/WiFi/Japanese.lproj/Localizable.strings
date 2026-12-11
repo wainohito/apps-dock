@@ -1,0 +1,75 @@
+/* Extras/WiFi/DockWiFiExtra.m:532 */
+" [test data]" = " [テストデータ]";
+
+/* Extras/WiFi/DockWiFiExtra.m:536 */
+"WLAN: %s (%d dBm, channel %d, %s)%@" = "WLAN: %1$s (%2$d dBm、チャンネル %3$d、%4$s)%5$@";
+
+/* Extras/WiFi/DockWiFiExtra.m:542 */
+"WLAN: joining %s%@" = "WLAN: %1$s に接続中%2$@";
+
+/* Extras/WiFi/DockWiFiExtra.m:545 */
+"WLAN: not connected%@" = "WLAN: 未接続%@";
+
+/* Extras/WiFi/DockWiFiExtra.m:567 */
+"WLAN: %@" = "WLAN: %@";
+
+/* Extras/WiFi/DockWiFiExtra.m:572 */
+"WLAN: joining %@" = "WLAN: %@ に接続中";
+
+/* Extras/WiFi/DockWiFiExtra.m:574 */
+"WLAN: not connected" = "WLAN: 未接続";
+
+/* Extras/WiFi/DockWiFiExtra.m:580 */
+"Disconnect from %@" = "%@ との接続を解除";
+
+/* Extras/WiFi/DockWiFiExtra.m:589 */
+"Looking for networks…" = "ネットワークを探しています...";
+
+/* Extras/WiFi/DockWiFiExtra.m:590 */
+"No networks found" = "ネットワークが見つかりません";
+
+/* Extras/WiFi/DockWiFiExtra.m:603 */
+"  (802.1X: use wlan(8))" = "  (802.1X: wlan(8) を使用)";
+
+/* Extras/WiFi/DockWiFiExtra.m:604 */
+"  (secured)" = "  (保護)";
+
+/* Extras/WiFi/DockWiFiExtra.m:614 */
+"Scan Again" = "もう一度探す";
+
+/* Extras/WiFi/DockWiFiExtra.m:619 */
+"Open Network Settings…" = "ネットワークの設定を開く...";
+
+/* Extras/WiFi/DockWiFiExtra.m:620 */
+"Network" = "ネットワーク";
+
+/* Extras/WiFi/DockWiFiExtra.m:643 */
+"wlan(8) failed." = "wlan(8) が失敗しました。";
+
+/* Extras/WiFi/DockWiFiExtra.m:715 */
+"The passphrase for “%@”:" = "「%@」のパスフレーズ:";
+
+/* Extras/WiFi/DockWiFiExtra.m:724 */
+"That passphrase for “%@” is incorrect. Try again:" = "「%@」のパスフレーズが違います。もう一度入力してください:";
+
+/* Extras/WiFi/DockWiFiExtra.m:725 */
+"The saved passphrase for “%@” is incorrect. Type it again:" = "保存されている「%@」のパスフレーズが違います。もう一度入力してください:";
+
+/* Extras/WiFi/DockWiFiExtra.m:741 */
+"Could not join “%@”. %@." = "「%1$@」に接続できませんでした。%2$@。";
+
+/* Extras/WiFi/DockWiFiExtra.m:744 */
+"The network is not in range" = "ネットワークが範囲外です";
+
+/* Extras/WiFi/DockWiFiExtra.m:744 */
+"wlan(8) failed" = "wlan(8) が失敗しました";
+
+/* Extras/WiFi/DockWiFiExtra.m:775 */
+"Join WLAN Network" = "WLAN ネットワークに接続";
+
+/* Extras/WiFi/DockWiFiExtra.m:803 */
+"Join" = "接続";
+
+/* Extras/WiFi/DockWiFiExtra.m:813 */
+"Cancel" = "キャンセル";
+
