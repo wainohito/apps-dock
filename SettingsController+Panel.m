@@ -163,7 +163,7 @@ DSPinToTop(NSView *view)
   dockView = AUTORELEASE([[NSView alloc]
 			   initWithFrame:NSMakeRect(0, 0, DSTabContentWidth,
 						    DSTabContentHeight)]);
-  tabItem = AUTORELEASE([[NSTabViewItem alloc] initWithIdentifier:NSLocalizedString(@"Dock", nil)]);
+  tabItem = AUTORELEASE([[NSTabViewItem alloc] initWithIdentifier:@"Dock"]);
   [tabItem setLabel:NSLocalizedString(@"Dock", nil)];
   [tabItem setView:dockView];
   [tabView addTabViewItem:tabItem];
@@ -171,7 +171,7 @@ DSPinToTop(NSView *view)
   appearanceView = AUTORELEASE([[NSView alloc]
 				 initWithFrame:NSMakeRect(0, 0, DSTabContentWidth,
 							  DSTabContentHeight)]);
-  tabItem = AUTORELEASE([[NSTabViewItem alloc] initWithIdentifier:NSLocalizedString(@"Appearance", nil)]);
+  tabItem = AUTORELEASE([[NSTabViewItem alloc] initWithIdentifier:@"Appearance"]);
   [tabItem setLabel:NSLocalizedString(@"Appearance", nil)];
   [tabItem setView:appearanceView];
   [tabView addTabViewItem:tabItem];
@@ -179,7 +179,7 @@ DSPinToTop(NSView *view)
   behaviorView = AUTORELEASE([[NSView alloc]
 			       initWithFrame:NSMakeRect(0, 0, DSTabContentWidth,
 							DSTabContentHeight)]);
-  tabItem = AUTORELEASE([[NSTabViewItem alloc] initWithIdentifier:NSLocalizedString(@"Behavior", nil)]);
+  tabItem = AUTORELEASE([[NSTabViewItem alloc] initWithIdentifier:@"Behavior"]);
   [tabItem setLabel:NSLocalizedString(@"Behavior", nil)];
   [tabItem setView:behaviorView];
   [tabView addTabViewItem:tabItem];
@@ -187,7 +187,7 @@ DSPinToTop(NSView *view)
   applicationsView = AUTORELEASE([[NSView alloc]
 				   initWithFrame:NSMakeRect(0, 0, DSTabContentWidth,
 							    DSTabContentHeight)]);
-  tabItem = AUTORELEASE([[NSTabViewItem alloc] initWithIdentifier:NSLocalizedString(@"Applications", nil)]);
+  tabItem = AUTORELEASE([[NSTabViewItem alloc] initWithIdentifier:@"Applications"]);
   [tabItem setLabel:NSLocalizedString(@"Applications", nil)];
   [tabItem setView:applicationsView];
   [tabView addTabViewItem:tabItem];
@@ -697,7 +697,7 @@ DSPinToTop(NSView *view)
   extrasView = AUTORELEASE([[NSView alloc]
 			     initWithFrame:NSMakeRect(0, 0, DSTabContentWidth,
 						      DSTabContentHeight)]);
-  tabItem = AUTORELEASE([[NSTabViewItem alloc] initWithIdentifier:NSLocalizedString(@"Extras", nil)]);
+  tabItem = AUTORELEASE([[NSTabViewItem alloc] initWithIdentifier:@"Extras"]);
   [tabItem setLabel:NSLocalizedString(@"Extras", nil)];
   [tabItem setView:extrasView];
   [tabView addTabViewItem:tabItem];
