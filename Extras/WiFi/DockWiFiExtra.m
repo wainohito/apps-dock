@@ -849,7 +849,7 @@ SetPasswordShown (NSTextField *field, BOOL shown)
     NSMakeRect(WFMargin, WFBottomMargin + WFButtonHeight + WFGroupGap,
 	       WFPanelWidth - 2 * WFMargin, WFSwitchHeight)];
   [_showPassword setButtonType:NSSwitchButton];
-  [_showPassword setTitle:@"Show password"];
+  [_showPassword setTitle:DockExtraString(@"Show password")];
   [_showPassword setState:NSOffState];
   [_showPassword setTarget:self];
   [_showPassword setAction:@selector(showPassword:)];

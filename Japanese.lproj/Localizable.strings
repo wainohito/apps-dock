@@ -16,7 +16,7 @@
 /* AppController+Recycler.m:106 */
 "The mounted filesystem could not be unmounted." = "マウントされたファイルシステムを解除できませんでした。";
 
-/* AppController+Recycler.m:160, AppController+Recycler.m:162, AppController+Recycler.m:180, DockView+Menus.m:211, SettingsController+Panel.m:601 */
+/* AppController+Recycler.m:160, AppController+Recycler.m:162, AppController+Recycler.m:180, DockView+Menus.m:214, SettingsController+Panel.m:601 */
 "Empty Recycler" = "ごみ箱を空にする";
 
 /* AppController+Recycler.m:161 */
@@ -61,7 +61,7 @@
 /* DockStartMenu.m:546 */
 "Back" = "戻る";
 
-/* DockStartMenu.m:560, DockStartMenu.m:768 */
+/* DockStartMenu.m:560, DockStartMenu.m:785 */
 "All apps" = "すべてのアプリ";
 
 /* DockStartMenu.m:569 */
@@ -82,46 +82,52 @@
 /* DockStartMenu.m:599 */
 "Pin to Start" = "スタートに固定";
 
-/* DockStartMenu.m:765 */
+/* DockStartMenu.m:604, DockView+Menus.m:138 */
+"Pin to taskbar" = "タスクバーに固定";
+
+/* DockStartMenu.m:782 */
 "Best matches" = "最も一致する項目";
 
-/* DockStartMenu.m:772 */
+/* DockStartMenu.m:789 */
 "Pinned" = "固定済み";
 
-/* DockStartMenu.m:851 */
+/* DockStartMenu.m:868 */
 "Setting" = "設定";
 
-/* DockStartMenu.m:851, SettingsController+Panel.m:505 */
+/* DockStartMenu.m:868, SettingsController+Panel.m:505 */
 "App" = "アプリ";
 
 /* DockView+Menus.m:42 */
 "Window" = "ウインドウ";
 
-/* DockView+Menus.m:50, DockView+Menus.m:163, DockView+Menus.m:179 */
+/* DockView+Menus.m:50, DockView+Menus.m:166, DockView+Menus.m:182 */
 "Restore" = "元に戻す";
 
 /* DockView+Menus.m:111 */
 "Application" = "アプリケーション";
 
-/* DockView+Menus.m:137 */
+/* DockView+Menus.m:139 */
 "Keep in Dock" = "Dock に残す";
 
-/* DockView+Menus.m:141 */
+/* DockView+Menus.m:143 */
+"Unpin from taskbar" = "タスクバーから外す";
+
+/* DockView+Menus.m:144 */
 "Remove from Dock" = "Dock から削除";
 
-/* DockView+Menus.m:146, SettingsController+Panel.m:574 */
+/* DockView+Menus.m:149, SettingsController+Panel.m:574 */
 "Open At Login" = "ログイン時に開く";
 
-/* DockView+Menus.m:153 */
+/* DockView+Menus.m:156 */
 "Show In File Viewer" = "ファイルビューアで表示";
 
-/* DockView+Menus.m:187 */
+/* DockView+Menus.m:190 */
 "Restore All" = "すべてを元に戻す";
 
-/* DockView+Menus.m:197 */
+/* DockView+Menus.m:200 */
 "Quit" = "終了";
 
-/* DockView+Menus.m:208, DockView+Tooltip.m:33 */
+/* DockView+Menus.m:211, DockView+Tooltip.m:33 */
 "Recycler" = "ごみ箱";
 
 /* DockView+Tooltip.m:28 */

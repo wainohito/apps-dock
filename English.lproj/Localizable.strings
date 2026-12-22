@@ -16,7 +16,7 @@
 /* AppController+Recycler.m:106 */
 "The mounted filesystem could not be unmounted." = "The mounted filesystem could not be unmounted.";
 
-/* AppController+Recycler.m:160, AppController+Recycler.m:162, AppController+Recycler.m:180, DockView+Menus.m:211, SettingsController+Panel.m:601 */
+/* AppController+Recycler.m:160, AppController+Recycler.m:162, AppController+Recycler.m:180, DockView+Menus.m:214, SettingsController+Panel.m:601 */
 "Empty Recycler" = "Empty Recycler";
 
 /* AppController+Recycler.m:161 */
@@ -61,7 +61,7 @@
 /* DockStartMenu.m:546 */
 "Back" = "Back";
 
-/* DockStartMenu.m:560, DockStartMenu.m:768 */
+/* DockStartMenu.m:560, DockStartMenu.m:785 */
 "All apps" = "All apps";
 
 /* DockStartMenu.m:569 */
@@ -82,46 +82,52 @@
 /* DockStartMenu.m:599 */
 "Pin to Start" = "Pin to Start";
 
-/* DockStartMenu.m:765 */
+/* DockStartMenu.m:604, DockView+Menus.m:138 */
+"Pin to taskbar" = "Pin to taskbar";
+
+/* DockStartMenu.m:782 */
 "Best matches" = "Best matches";
 
-/* DockStartMenu.m:772 */
+/* DockStartMenu.m:789 */
 "Pinned" = "Pinned";
 
-/* DockStartMenu.m:851 */
+/* DockStartMenu.m:868 */
 "Setting" = "Setting";
 
-/* DockStartMenu.m:851, SettingsController+Panel.m:505 */
+/* DockStartMenu.m:868, SettingsController+Panel.m:505 */
 "App" = "App";
 
 /* DockView+Menus.m:42 */
 "Window" = "Window";
 
-/* DockView+Menus.m:50, DockView+Menus.m:163, DockView+Menus.m:179 */
+/* DockView+Menus.m:50, DockView+Menus.m:166, DockView+Menus.m:182 */
 "Restore" = "Restore";
 
 /* DockView+Menus.m:111 */
 "Application" = "Application";
 
-/* DockView+Menus.m:137 */
+/* DockView+Menus.m:139 */
 "Keep in Dock" = "Keep in Dock";
 
-/* DockView+Menus.m:141 */
+/* DockView+Menus.m:143 */
+"Unpin from taskbar" = "Unpin from taskbar";
+
+/* DockView+Menus.m:144 */
 "Remove from Dock" = "Remove from Dock";
 
-/* DockView+Menus.m:146, SettingsController+Panel.m:574 */
+/* DockView+Menus.m:149, SettingsController+Panel.m:574 */
 "Open At Login" = "Open At Login";
 
-/* DockView+Menus.m:153 */
+/* DockView+Menus.m:156 */
 "Show In File Viewer" = "Show In File Viewer";
 
-/* DockView+Menus.m:187 */
+/* DockView+Menus.m:190 */
 "Restore All" = "Restore All";
 
-/* DockView+Menus.m:197 */
+/* DockView+Menus.m:200 */
 "Quit" = "Quit";
 
-/* DockView+Menus.m:208, DockView+Tooltip.m:33 */
+/* DockView+Menus.m:211, DockView+Tooltip.m:33 */
 "Recycler" = "Recycler";
 
 /* DockView+Tooltip.m:28 */
